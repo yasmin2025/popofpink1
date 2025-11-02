@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مخبز POP OF PINK - تواصل معنا</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="images/logo.jpg" alt="POP OF PINK Logo">
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="about.html" class="nav-link">نبذة عنا</a></li>
+                    <li><a href="services.html" class="nav-link">الخدمات</a></li>
+                    <li><a href="products.html" class="nav-link">المنتجات</a></li>
+                    <li><a href="contact.html" class="nav-link active">تواصل معنا</a></li>
+
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- تعليق: قسم التواصل الرئيسي -->
+    <section id="contact" class="contact page-section">
+        <div class="container">
+            <!-- تعليق: ترويسة قسم التواصل مع العنوان والوصف -->
+            <div class="section-header">
+                <h2 class="section-title">تواصل معنا</h2>
+                <div class="title-decoration"></div>
+                <p class="section-subtitle">نحن هنا دائمًا للإجابة على أسئلتكم واستقبال طلباتكم</p>
+            </div>
+            <!-- تعليق: محتوى قسم التواصل - يتضمن معلومات الاتصال ونموذج التواصل -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>الهاتف</h3>
+                            <p>+966 ** *** ****</p>
+                            <p>+966 ** *** ****</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>البريد الإلكتروني</h3>
+                            <p>info@popofpink-bakery.com</p>
+                            <p>orders@popofpink-bakery.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>العنوان</h3>
+                            <p>الزاهر</p>
+                            <p>مكه، المملكة العربية السعودية</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>ساعات العمل</h3>
+                            <p>السبت - الخميس: 6:00 ص - 11:00 م</p>
+                            <p>الجمعة: 2:00 م - 11:00 م</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- تعليق: نموذج التواصل -->
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <!-- تعليق: حقول النموذج - الاسم، البريد الإلكتروني، رقم الهاتف، الموضوع، والرسالة -->
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="الاسم الكامل" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="البريد الإلكتروني" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="رقم الهاتف" required>
+                        </div>
+                        <div class="form-group">
+                            <select id="subject" name="subject" required>
+                                <option value="">اختر موضوع الرسالة</option>
+                                <option value="general">استفسار عام</option>
+                                <option value="order">طلب خاص</option>
+                                <option value="complaint">شكوى</option>
+                                <option value="suggestion">اقتراح</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="نص الرسالة" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="images/logo.jpg" alt="POP OF PINK Logo">
+                    </div>
+                    <p>مخبز POP OF PINK - حيث يلتقي الطعم الأصيل بالجودة العالية</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">نبذة عنا</a></li>
+                        <li><a href="services.html">الخدمات</a></li>
+                        <li><a href="products.html">المنتجات</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>منتجاتنا</h3>
+                    <ul>
+                        <li><a href="products.html">مخبوزات</a></li>
+                        <li><a href="products.html">كيك وحلويات</a></li>
+                        <li><a href="products.html">قهوة مختصة</a></li>
+                        <li><a href="products.html">مشروبات</a></li>
+                        <li><a href="products.html">كرواسان</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>معلومات التواصل</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-phone"></i> +966 ** *** ****</p>
+                        <p><i class="fas fa-envelope"></i> info@popofpink-bakery.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> مكه، السعودية</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 مخبز POP OF PINK. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مخبز POP OF PINK - منتجاتنا</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="images/logo.jpg" alt="POP OF PINK Logo">
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                    <li><a href="about.html" class="nav-link">نبذة عنا</a></li>
+                    <li><a href="services.html" class="nav-link">الخدمات</a></li>
+                    <li><a href="products.html" class="nav-link active">المنتجات</a></li>
+                    <li><a href="contact.html" class="nav-link">تواصل معنا</a></li>
+
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- تعليق: قسم المنتجات الرئيسي -->
+    <section id="products" class="products page-section">
+        <div class="container">
+            <!-- تعليق: ترويسة قسم المنتجات مع العنوان والوصف -->
+            <div class="section-header">
+                <h2 class="section-title">منتجاتنا</h2>
+                <div class="title-decoration"></div>
+                <p class="section-subtitle">اكتشفوا تشكيلتنا المتنوعة من المنتجات الطازجة</p>
+            </div>
+            
+            <!-- تعليق: فئات المنتجات - تم تبسيطها للإبقاء على المخبوزات فقط بناءً على طلب المستخدم -->
+            <div class="product-categories">
+                <button class="category-btn active" data-category="all">جميع المنتجات</button>
+                <button class="category-btn" data-category="bread">مخبوزات</button>
+            </div>
+
+            <!-- تعليق: شبكة عرض المنتجات -->
+            <div class="products-grid" id="products-grid">
+                <!-- تعليق: سيتم تحميل المنتجات ديناميكيًا بواسطة JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="images/logo.jpg" alt="POP OF PINK Logo">
+                    </div>
+                    <p>مخبز POP OF PINK - حيث يلتقي الطعم الأصيل بالجودة العالية</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">نبذة عنا</a></li>
+                        <li><a href="services.html">الخدمات</a></li>
+                        <li><a href="products.html">المنتجات</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>منتجاتنا</h3>
+                    <ul>
+                        <li><a href="products.html">مخبوزات</a></li>
+                        <li><a href="products.html">كيك وحلويات</a></li>
+                        <li><a href="products.html">قهوة مختصة</a></li>
+                        <li><a href="products.html">مشروبات</a></li>
+                        <li><a href="products.html">كرواسان</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>معلومات التواصل</h3>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-phone"></i> +966 ** *** ****</p>
+                        <p><i class="fas fa-envelope"></i> info@popofpink-bakery.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> مكه، السعودية</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 مخبز POP OF PINK. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
